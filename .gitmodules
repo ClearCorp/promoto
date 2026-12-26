@@ -1,7 +1,7 @@
 [submodule "avilavenegas/motorcycle_set"]
 	path = avilavenegas/motorcycle_set
 	url = git@github.com:avilavenegas/motorcycle_set.git
-	branch = v18
+	branch = produccion
 [submodule "costarica"]
 	path = costarica
 	url = git@git.vauxoo.com:vauxoo/costarica.git
